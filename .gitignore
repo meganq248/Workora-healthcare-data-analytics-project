@@ -222,5 +222,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-#Data files
+#Data and extra given files
 *.csv
+*.pdf
+START-HERE.txt
