@@ -222,7 +222,9 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-#Data and extra given files
-*.csv
-*.pdf
+# Extra given files
 START-HERE.txt
+
+# Saved checkpoints
+.ipynb_checkpoints/
+anaconda_projects/
